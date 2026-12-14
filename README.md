@@ -18,4 +18,4 @@ A candle lights up at home when the family gathers. With a tap on a tablet, the 
 
 The interactive Three.js simulation lets visitors experience Sunday dinner from both sides of the call and see how a tap on the tablet becomes a physical gesture at the table.
 
-[Watch the video](https://www.youtube.com/watch?v=TGskWqGYyWw) · [View source](https://github.com/aabinfinite/BeyondScreen-Demo)
+[Try the 3D demo](https://aabinfinite.github.io/beyondscreen/) · [Watch the video](https://www.youtube.com/watch?v=TGskWqGYyWw) · [View source](https://github.com/aabinfinite/beyondscreen)
