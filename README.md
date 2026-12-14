@@ -12,8 +12,6 @@ In a benchmark on 32 small subproblems from GIDEON’s published network, the ta
 
 **A tabletop telepresence robot for the [2026–27 Stanford Center on Longevity Design Challenge](https://longevity.stanford.edu/design-challenge/)**
 
-[![BeyondScreen tabletop robot and invitation candle](https://raw.githubusercontent.com/aabinfinite/beyondscreen/main/docs/assembled.png)](https://aabinfinite.github.io/beyondscreen/)
-
 When a grandchild starts telling a story across the dinner table, a grandparent on a video call often has to ask someone to turn the phone. BeyondScreen puts that choice in the grandparent’s hands.
 
 A candle lights up at home when the family gathers. With a tap on a tablet, the guest joins dinner through a phone mounted on a small robot. They can turn toward a speaker, raise a hand to join the conversation, or join a toast.
